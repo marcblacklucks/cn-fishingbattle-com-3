@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://marcblacklucks.github.io/cn-fishingbattle-com-3/sitemap.xml

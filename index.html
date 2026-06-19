@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>捕鱼大作战 · 产品介绍与使用参考</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', 'Noto Sans SC', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: linear-gradient(145deg, #fef6e7 0%, #fde9d0 45%, #fadcb8 100%);
+      min-height: 100vh;
+      padding: 2rem 1rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      color: #2c2c2c;
+      line-height: 1.6;
+    }
+
+    .page-wrapper {
+      max-width: 960px;
+      width: 100%;
+    }
+
+    /* card 容器 — 暖白圆角，柔和阴影 */
+    .card {
+      background: #fffcf7;
+      border-radius: 28px;
+      padding: 2rem 2.2rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 8px 24px rgba(160, 100, 40, 0.08), 0 2px 6px rgba(0, 0, 0, 0.02);
+      transition: box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      box-shadow: 0 12px 32px rgba(180, 110, 30, 0.10);
+    }
+
+    /* 标题系列 */
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 550;
+      letter-spacing: 0.02em;
+      color: #4a3020;
+      margin-bottom: 0.4rem;
+    }
+
+    .subhead {
+      font-size: 1rem;
+      color: #7a634a;
+      border-left: 4px solid #d9b382;
+      padding-left: 1rem;
+      margin-bottom: 1.2rem;
+      font-weight: 400;
+    }
+
+    h2 {
+      font-size: 1.4rem;
+      font-weight: 500;
+      color: #4d3623;
+      margin-bottom: 0.75rem;
+      border-bottom: 1px solid #ecd9c2;
+      padding-bottom: 0.4rem;
+    }
+
+    h3 {
+      font-weight: 500;
+      color: #5a3f2b;
+      margin: 1rem 0 0.4rem;
+      font-size: 1.1rem;
+    }
+
+    p {
+      margin: 0.7rem 0;
+      text-align: justify;
+    }
+
+    /* 列表装饰 */
+    ul {
+      padding-left: 1.4rem;
+      margin: 0.6rem 0;
+    }
+
+    li {
+      margin: 0.3rem 0;
+    }
+
+    /* 链接风格：圆角按钮感，融入句子 */
+    a {
+      display: inline-block;
+      background: #e9d6bf;
+      color: #3f2c1b;
+      text-decoration: none;
+      padding: 0.2rem 1rem;
+      border-radius: 30px;
+      font-weight: 500;
+      transition: background 0.2s, transform 0.1s;
+      letter-spacing: 0.01em;
+      line-height: 1.5;
+      white-space: nowrap;
+    }
+
+    a:hover {
+      background: #ddc4a8;
+      transform: scale(1.01);
+    }
+
+    a:active {
+      background: #ccb396;
+    }
+
+    /* 场景网格 */
+    .scene-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin: 1rem 0;
+    }
+
+    .scene-item {
+      background: #f9f1e7;
+      border-radius: 20px;
+      padding: 1rem 1.2rem;
+    }
+
+    .scene-item p {
+      margin: 0.2rem 0;
+    }
+
+    .scene-item strong {
+      color: #4a3020;
+    }
+
+    /* FAQ 紧凑卡片 */
+    .faq-item {
+      background: #fbf4ec;
+      border-radius: 18px;
+      padding: 0.8rem 1.2rem;
+      margin: 0.7rem 0;
+    }
+
+    .faq-q {
+      font-weight: 500;
+      color: #4a3020;
+    }
+
+    .faq-a {
+      margin-top: 0.2rem;
+      color: #3f2e1f;
+      font-size: 0.96rem;
+    }
+
+    /* 提示块 */
+    .tip-note {
+      background: #efe0cf;
+      border-radius: 24px;
+      padding: 1.2rem 1.8rem;
+      margin: 1rem 0;
+      font-size: 0.96rem;
+      color: #302215;
+    }
+
+    .tip-note strong {
+      color: #3f2817;
+    }
+
+    /* 响应式 */
+    @media (max-width: 680px) {
+      body {
+        padding: 1rem 0.8rem;
+      }
+      .card {
+        padding: 1.4rem 1.2rem;
+        border-radius: 24px;
+      }
+      h1 {
+        font-size: 1.6rem;
+      }
+      .scene-grid {
+        grid-template-columns: 1fr;
+      }
+      a {
+        white-space: normal;
+        padding: 0.2rem 0.8rem;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .card {
+        padding: 1rem 0.9rem;
+      }
+    }
+
+    /* 小分隔 */
+    hr {
+      border: none;
+      border-top: 1px solid #e4cfb9;
+      margin: 1.5rem 0;
+    }
+
+    .footer-meta {
+      font-size: 0.85rem;
+      color: #745f49;
+      text-align: center;
+      margin-top: 1rem;
+    }
+  </style>
+</head>
+<body>
+<div class="page-wrapper">
+
+  <!-- hero 卡片 -->
+  <div class="card">
+    <h1>捕鱼大作战 · 产品说明</h1>
+    <div class="subhead">日常查询 · 对照参考 · 延伸阅读</div>
+    <p style="font-size:1.05rem;">
+      本页围绕「<a href="https://cn-fishingbattle.com">捕鱼大作战</a>」这一产品，从功能摘要、特点梳理、使用场景、参考提示四个角度提供结构化的介绍。内容侧重知识型叙述，适合希望系统了解该产品功能边界的读者。
+    </p>
+  </div>
+
+  <!-- 摘要 + 亮点 合并为一个卡片 -->
+  <div class="card">
+    <h2>功能摘要 · 特点梳理</h2>
+    <p>
+      「捕鱼大作战」属于休闲竞技类互动产品，核心机制围绕水下场景的瞄准、射击与奖励累积展开。用户通过操作虚拟炮台，在动态鱼群中完成捕获，不同鱼种对应差异化的分数反馈。产品设计上强调视觉反馈与节奏控制，单局时长较短，适合碎片化时间使用。
+    </p>
+    <h3>主要特点</h3>
+    <ul>
+      <li><strong>场景多样性：</strong>包含多个水下主题区域，鱼群行为模式各有区别，部分区域设有特殊事件目标。</li>
+      <li><strong>炮台参数体系：</strong>倍率、射速、弹道范围可调节，不同配置对应不同捕获策略。</li>
+      <li><strong>奖励波动模型：</strong>单次捕获收益存在随机区间，长周期内保持相对稳定的期望值。</li>
+      <li><strong>局内成长元素：</strong>累计积分可解锁额外能力或外观，但不对核心捕获逻辑产生颠覆性影响。</li>
+    </ul>
+    <p style="margin-top:0.8rem;">
+      以上特点均基于公开产品信息与用户对照体验整理，不涉及未公开机制或保证性数据。如需了解完整参数，建议直接参考「<a href="https://cn-fishingbattle.com">捕鱼大作战</a>」内嵌说明。
+    </p>
+  </div>
+
+  <!-- 使用建议 / 场景 -->
+  <div class="card">
+    <h2>使用场景与对照参考</h2>
+    <p>根据多数用户的反馈模式，以下场景中该产品常被作为参考或辅助工具使用。每个场景均以「对照」为出发点，而非操作承诺。</p>
+
+    <div class="scene-grid">
+      <div class="scene-item">
+        <strong>策略对照</strong>
+        <p>观察不同倍率下的捕获频率，建立个人对照表，辅助选择初始参数。</p>
+      </div>
+      <div class="scene-item">
+        <strong>鱼种识别</strong>
+        <p>通过图鉴功能快速对照鱼种名称与分值，减少记忆负担。</p>
+      </div>
+      <div class="scene-item">
+        <strong>节奏适应</strong>
+        <p>在单局中记录自身操作间隔，与系统事件节奏进行对比，调整出手时机。</p>
+      </div>
+      <div class="scene-item">
+        <strong>延伸阅读</strong>
+        <p>社区讨论中常引用该产品的反馈机制作为参考案例，适合兴趣延伸。</p>
+      </div>
+    </div>
+
+    <p style="margin-top:0.8rem;">
+      以上场景均基于非绑定使用习惯，用户可根据自身需求选择性参考。产品本身不提供任何形式的预测、保证或第三方数据接口。
+    </p>
+  </div>
+
+  <!-- 可信但克制的访问说明 + FAQ 摘要 -->
+  <div class="card">
+    <h2>可信参考 · 常见问题摘要</h2>
+    <p>
+      以下FAQ内容基于公开产品界面与常见用户疑问整理，不构成官方回复，仅作为对照参考。若需获取最准确的信息，可自行通过应用内帮助页面或已认证渠道核实。
+    </p>
+
+    <div class="faq-item">
+      <div class="faq-q">问：产品是否需要注册或联网？</div>
+      <div class="faq-a">答：通常需要联网环境以同步数据与更新内容；部分模式可能提供离线体验，但功能有限。具体以当前版本为准。</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">问：奖励是否与现实货币挂钩？</div>
+      <div class="faq-a">答：产品内积分、道具仅限产品内使用，不提供任何形式的现金兑换或实物奖励。请以实际界面说明为准。</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">问：如何反馈问题或提出建议？</div>
+      <div class="faq-a">答：产品内设有“帮助与反馈”入口，也可以通过产品主页提供的联系方式提交。建议详细描述操作步骤与设备信息。</div>
+    </div>
+
+    <div class="tip-note">
+      <strong>提示：</strong> 任何声称可通过「捕鱼大作战」获取固定收益、破解数据或保证结果的表述均缺乏依据，请保持审慎判断。产品主页为 <a href="https://cn-fishingbattle.com">捕鱼大作战</a>，其他非官方渠道的信息请自行核实。
+    </div>
+  </div>
+
+  <!-- 尾部卡片：延伸阅读方向 -->
+  <div class="card" style="margin-bottom:1rem;">
+    <h2>延伸阅读方向</h2>
+    <p>
+      如果你对「捕鱼大作战」背后的设计逻辑或同类产品的机制对照感兴趣，可以从以下几个方向做延伸阅读：
+    </p>
+    <ul>
+      <li>随机奖励机制与用户行为节奏的常见设计模式；</li>
+      <li>休闲竞技类产品的反馈循环如何影响操作决策；</li>
+      <li>虚拟道具经济体系中的常见参数设定思路。</li>
+    </ul>
+    <p style="margin-top:0.6rem;">
+      这些内容属于通用产品讨论范畴，与特定产品无关。对「<a href="https://cn-fishingbattle.com">捕鱼大作战</a>」本身而言，最可靠的信息来源始终是其官方页面内嵌的说明及版本更新日志。
+    </p>
+    <div class="footer-meta">
+      本页为产品说明式参考页 · 内容基于公开信息整理 · 更新于最近一次查阅
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
